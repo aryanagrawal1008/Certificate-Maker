@@ -79,17 +79,6 @@ export async function generateBulkPdf(
       font: helveticaFont,
       color: hexToRgbPdf(options.colorHex),
     });
-
-    const watermarkText = "Made with love by Aryan Agrawal";
-    const watermarkSize = 10;
-    const watermarkWidth = helveticaFont.widthOfTextAtSize(watermarkText, watermarkSize);
-    page.drawText(watermarkText, {
-      x: width - watermarkWidth - 20,
-      y: 20,
-      size: watermarkSize,
-      font: helveticaFont,
-      color: rgb(0.5, 0.5, 0.5),
-    });
   }
 
   return await pdfDoc.save();

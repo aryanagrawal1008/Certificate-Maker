@@ -1,4 +1,4 @@
-import React, { useCallback } from 'react';
+import { useCallback } from 'react';
 import { useDropzone, type Accept } from 'react-dropzone';
 import { UploadCloud, File as FileIcon } from 'lucide-react';
 

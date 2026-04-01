@@ -207,6 +207,10 @@ export default function App() {
           </div>
         </div>
       </div>
+
+      <footer style={{ textAlign: 'center', marginTop: '4rem', padding: '2rem 0', color: 'rgba(255,255,255,0.5)', borderTop: '1px solid var(--glass-border)' }}>
+        <p style={{ margin: 0, fontSize: '0.9rem' }}>Made with ❤️ by Aryan Agrawal</p>
+      </footer>
     </div>
   );
 }

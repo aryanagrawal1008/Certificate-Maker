@@ -45,6 +45,18 @@ export async function generatePptx(
       bold: true,
       fontFace: "Helvetica",
     });
+
+    // Add watermark
+    slide.addText("Made with love by Aryan Agrawal", {
+      x: wInches - 3.0,
+      y: hInches - 0.4,
+      w: 2.8,
+      h: 0.3,
+      fontSize: 10,
+      color: "888888",
+      align: "right",
+      fontFace: "Helvetica",
+    });
   }
 
   const blob = await pptx.write({ outputType: "blob" }) as Blob;
